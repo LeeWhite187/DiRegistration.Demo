@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LightInject" Version="7.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\DiRegistrationDemo.Service1.Lib\DiRegistrationDemo.Service1.Lib.csproj" />
+    <ProjectReference Include="..\..\src\DiRegistrationDemo.Service2.Lib\DiRegistrationDemo.Service2.Lib.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DryIoc.dll" Version="5.4.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\DiRegistrationDemo.Service1.Lib\DiRegistrationDemo.Service1.Lib.csproj" />
+    <ProjectReference Include="..\..\src\DiRegistrationDemo.Service2.Lib\DiRegistrationDemo.Service2.Lib.csproj" />
+  </ItemGroup>
+
+</Project>
